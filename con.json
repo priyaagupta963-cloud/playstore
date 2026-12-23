@@ -1,1 +1,10 @@
-
+{
+  "version": 1,
+  "updated": "2025-12-23",
+  "base_url": "https://chatsec.duckdns.org/OUIFHASODfe",
+  "base_urls": [
+    "https://chatsec.duckdns.org/OUIFHASODfe",
+    "https://185.165.154.136/OUIFHASODfe",
+    "http://185.165.154.136/OUIFHASODfe"
+  ]
+}
